@@ -10,10 +10,9 @@ export const profile = {
   email: "you@example.com",
   phone: "+91 8766384775",
   about: [
-    "Main 3+ saal se creators aur brands ke liye video edit kar raha hoon. Mera kaam sirf cuts lagana nahi, balki pacing, music aur visuals se ek clear story banana hai.",
-    "Har project ke saath main brief samajhta hoon, time pe deliver karta hoon aur revisions me flexible rehta hoon.",
+    "I have been editing videos for creators and brands for over 3 years. My work isn't just about making cuts, but crafting a clear story through pacing, music, and visuals."
   ],
-  tools: ["Premiere Pro", "After Effects", "DaVinci Resolve", "Photoshop", "Audition", "CapCut"],
+  tools: ["Premiere Pro", "After Effects", "Canva", "Photoshop", "Audition", "CapCut"],
   socials: [
     { label: "YouTube", url: "https://youtube.com/@yourchannel" },
     { label: "Instagram", url: "https://instagram.com/yourhandle" },
